@@ -34,6 +34,7 @@ enum wasmtime_strategy_enum { // Strategy
   /// Indicates that Wasmtime will unconditionally use Cranelift to compile
   /// WebAssembly code.
   WASMTIME_STRATEGY_CRANELIFT,
+  WASMTIME_STRATEGY_WINCH,
 };
 
 /**
